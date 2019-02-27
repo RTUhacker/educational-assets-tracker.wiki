@@ -14,7 +14,7 @@ Each one of us will complete his own given task. Everything will be tested and p
 ## Evaluation
 We believe that our idea can assist a lot of companies that struggle with discipline and structure.
 # Done up to now
-We have developed the first prototype. We are able to launch our android based application that later on sends it’s geolocation information to our friebase server.
+We have developed the first prototype applicaton. We are able to launch our android based application that later on sends it’s geolocation information to our friebase server.
 # To be done
 We have to create our trackers backend that receives realtime updates of the locations from our firebase realtime database.We also have to create our map that will show the location of the devices using our app.
 # Challenges
